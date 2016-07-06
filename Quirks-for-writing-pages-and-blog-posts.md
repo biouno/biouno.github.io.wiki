@@ -28,3 +28,16 @@ Won't be displayed correctly. But;
     Text
 
 Will be. The same for code blocks. In most cases, keeping paragraphs and elements separated from each other by a blank line is quite safe, and should help your pages to be correctly rendered.
+
+## 4. Tables
+
+Tables are rendered by the browser, with certain CSS styles. The current theme of our site uses [Pure CSS](http://purecss.io/). Some other sites use Bootstrap, Semantic UI, Foundation, Grid, etc. Tables - and other 
+
+HTML elements - may be rendered differently depending on the framework. But normally elements are marked to be rendered in some way by using classes or ID's.
+
+Pure CSS uses the **pure-table** CSS class. So if you add a Markdown table (or even an HTML table), you also need to set the CSS class. The current Markdown library in GitHub pages/Jekyll supports the following syntax:
+
+    {:.class-name}
+    | table ...|
+
+By adding the class name to your table, as above, you should see it rendered correctly.
